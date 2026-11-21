@@ -9,6 +9,8 @@ export default function CustomerDashboardPage() {
   const [dashboard, setDashboard] = useState<CustomerDashboard | null>(null);
   const [error, setError] = useState('');
   const [locationStatus, setLocationStatus] = useState('');
+  useEffect(() => { alert("This website may take a little longer to load because it is hosted for free :).."); }, []); 
+
 
   useEffect(() => {
     if (!user) return;

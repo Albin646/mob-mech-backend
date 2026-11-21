@@ -1,7 +1,12 @@
 import { Link } from 'react-router-dom';
+import { useEffect } from 'react';
 
 export default function Home() {
+
+  useEffect(() => { alert("This website may take a little longer to load because it is hosted for free :).."); }, []); 
   return (
+
+    
     <div className="landing">
       <div className="landing-hero">
         <div className="hero-badge">MobMech</div>

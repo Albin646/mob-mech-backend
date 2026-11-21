@@ -10,6 +10,7 @@ export default function MechanicDashboardPage() {
   const [error, setError] = useState('');
   const [locationStatus, setLocationStatus] = useState('');
 
+
   useEffect(() => {
     if (!user?.mechanicId) return;
 
@@ -47,7 +48,7 @@ export default function MechanicDashboardPage() {
       <div className="page-header">
         <div>
           <h1>Mechanic dashboard</h1>
-          <p className="muted">Welcome back, {user?.name}</p>
+          <p className="welcome-text">Welcome back, {user?.name}</p>
         </div>
         <button type="button" className="btn btn-secondary" onClick={updateLocation}>
           Update my location
