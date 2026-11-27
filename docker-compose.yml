@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    container_name: instantmech-backend
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/mobmech
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: Albin@19122003
+
